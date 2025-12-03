@@ -1,0 +1,28 @@
+# Social Pulse Configuration
+
+# Data settings
+data:
+  sample_size: 5000
+  time_window_hours: 24
+  platforms:
+    - Twitter
+    - Reddit
+    - Facebook
+
+# Model settings
+model:
+  sentiment_model: "distilbert-base-uncased"
+  batch_size: 32
+  confidence_threshold: 0.7
+
+# Visualization settings
+visualization:
+  default_chart_height: 400
+  color_scheme: "plotly"
+  show_advanced_metrics: true
+
+# Dashboard settings
+dashboard:
+  refresh_interval: 300  # seconds
+  max_posts_display: 100
+  enable_live_stream: false
